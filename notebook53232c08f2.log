@@ -1,0 +1,766 @@
+[{"stream_name":"stderr","time":8.192793407,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.192847944,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.192852834,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.192855702,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.827649496,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.827708808,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.827717658,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.827721523,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.0516207,"data":"========== ASL PROJECT ENVIRONMENT ==========\n"}
+,{"stream_name":"stdout","time":17.05165511,"data":"Python: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":17.051660419,"data":"PyTorch: 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":17.051665128,"data":"NumPy: 2.1.3\n"}
+,{"stream_name":"stdout","time":17.051693685,"data":"Pandas: 2.3.3\n"}
+,{"stream_name":"stdout","time":17.051697921,"data":"\n"}
+,{"stream_name":"stdout","time":17.051705353,"data":"CUDA available: True\n"}
+,{"stream_name":"stdout","time":17.051709074,"data":"Selected device: cuda:0\n"}
+,{"stream_name":"stdout","time":17.05171271,"data":"GPU count: 2\n"}
+,{"stream_name":"stdout","time":17.051716436,"data":"GPU 0: Tesla T4\n"}
+,{"stream_name":"stdout","time":17.051720056,"data":"GPU 1: Tesla T4\n"}
+,{"stream_name":"stdout","time":17.051723561,"data":"\n"}
+,{"stream_name":"stdout","time":17.051727253,"data":"========== PROJECT DIRECTORIES ==========\n"}
+,{"stream_name":"stdout","time":17.051731185,"data":"Project: /kaggle/working/ASL_Project\n"}
+,{"stream_name":"stdout","time":17.05173525,"data":"Checkpoints: /kaggle/working/ASL_Project/checkpoints\n"}
+,{"stream_name":"stdout","time":17.051739526,"data":"Models: /kaggle/working/ASL_Project/models\n"}
+,{"stream_name":"stdout","time":17.051744173,"data":"Reports: /kaggle/working/ASL_Project/reports\n"}
+,{"stream_name":"stdout","time":17.05174791,"data":"Exports: /kaggle/working/ASL_Project/exports\n"}
+,{"stream_name":"stdout","time":17.051752316,"data":"\n"}
+,{"stream_name":"stdout","time":17.051757265,"data":"CELL 1 COMPLETED!\n"}
+,{"stream_name":"stdout","time":17.067790061,"data":"========== AVAILABLE KAGGLE DATASETS ==========\n"}
+,{"stream_name":"stdout","time":17.067813851,"data":"\n"}
+,{"stream_name":"stdout","time":17.067817585,"data":"\n"}
+,{"stream_name":"stdout","time":17.067820857,"data":"Dataset name: notebooks\n"}
+,{"stream_name":"stdout","time":17.067824089,"data":"Dataset path: /kaggle/input/notebooks\n"}
+,{"stream_name":"stdout","time":17.067827566,"data":"Number of top-level items: 1\n"}
+,{"stream_name":"stdout","time":17.067832334,"data":"First 15 items:\n"}
+,{"stream_name":"stdout","time":17.067840185,"data":"  [FOLDER] gusthema\n"}
+,{"stream_name":"stdout","time":17.067842632,"data":"\n"}
+,{"stream_name":"stdout","time":17.067844755,"data":"Dataset name: datasets\n"}
+,{"stream_name":"stdout","time":17.067846924,"data":"Dataset path: /kaggle/input/datasets\n"}
+,{"stream_name":"stdout","time":17.067875793,"data":"Number of top-level items: 2\n"}
+,{"stream_name":"stdout","time":17.067879879,"data":"First 15 items:\n"}
+,{"stream_name":"stdout","time":17.067883378,"data":"  [FOLDER] risangbaskoro\n"}
+,{"stream_name":"stdout","time":17.067886758,"data":"  [FOLDER] grassknoted\n"}
+,{"stream_name":"stdout","time":17.067890284,"data":"\n"}
+,{"stream_name":"stdout","time":17.067893612,"data":"========== DATASET DISCOVERY COMPLETED ==========\n"}
+,{"stream_name":"stdout","time":17.08130773,"data":"========== CONNECTED ASL DATASETS ==========\n"}
+,{"stream_name":"stdout","time":17.081335453,"data":"\n"}
+,{"stream_name":"stdout","time":17.081339835,"data":"Dataset: notebooks\n"}
+,{"stream_name":"stdout","time":17.081343209,"data":"Path: /kaggle/input/notebooks\n"}
+,{"stream_name":"stdout","time":17.08134663,"data":"Contents: ['gusthema']\n"}
+,{"stream_name":"stdout","time":17.081349735,"data":"\n"}
+,{"stream_name":"stdout","time":17.081352667,"data":"Dataset: datasets\n"}
+,{"stream_name":"stdout","time":17.08135575,"data":"Path: /kaggle/input/datasets\n"}
+,{"stream_name":"stdout","time":17.081359047,"data":"Contents: ['risangbaskoro', 'grassknoted']\n"}
+,{"stream_name":"stdout","time":17.081362115,"data":"\n"}
+,{"stream_name":"stdout","time":17.081365473,"data":"Dataset inspection completed!\n"}
+,{"stream_name":"stdout","time":17.21257026,"data":"\n"}
+,{"stream_name":"stdout","time":17.212613214,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":17.212617073,"data":"DATASET: ASL Alphabet\n"}
+,{"stream_name":"stdout","time":17.212619695,"data":"PATH: /kaggle/input/datasets/grassknoted\n"}
+,{"stream_name":"stdout","time":17.212622199,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":23.736602303,"data":"Total files: 87028\n"}
+,{"stream_name":"stdout","time":23.736643415,"data":"\n"}
+,{"stream_name":"stdout","time":23.736646543,"data":"File types:\n"}
+,{"stream_name":"stdout","time":23.736648874,"data":".jpg : 87028\n"}
+,{"stream_name":"stdout","time":23.736651078,"data":"\n"}
+,{"stream_name":"stdout","time":23.736653265,"data":"Sample files:\n"}
+,{"stream_name":"stdout","time":23.736655535,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/A_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736657885,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/B_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736660506,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/C_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736678998,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/D_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736699716,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/E_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736704304,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/F_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736708421,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/G_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736711878,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/H_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736715397,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/I_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736718678,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/J_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736742479,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/K_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736745175,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/L_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736747516,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/M_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736749751,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/N_test.jpg\n"}
+,{"stream_name":"stdout","time":23.736751997,"data":"/kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test/O_test.jpg\n"}
+,{"stream_name":"stdout","time":23.73675424,"data":"\n"}
+,{"stream_name":"stdout","time":23.736756408,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":23.736758621,"data":"DATASET: WLASL\n"}
+,{"stream_name":"stdout","time":23.736760745,"data":"PATH: /kaggle/input/datasets/risangbaskoro\n"}
+,{"stream_name":"stdout","time":23.736762913,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":24.777992074,"data":"Total files: 11987\n"}
+,{"stream_name":"stdout","time":24.778026054,"data":"\n"}
+,{"stream_name":"stdout","time":24.778031684,"data":"File types:\n"}
+,{"stream_name":"stdout","time":24.778035466,"data":".mp4 : 11980\n"}
+,{"stream_name":"stdout","time":24.778038932,"data":".json : 5\n"}
+,{"stream_name":"stdout","time":24.778042332,"data":".txt : 2\n"}
+,{"stream_name":"stdout","time":24.778046103,"data":"\n"}
+,{"stream_name":"stdout","time":24.778049851,"data":"Sample files:\n"}
+,{"stream_name":"stdout","time":24.778053771,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/WLASL_v0.3.json\n"}
+,{"stream_name":"stdout","time":24.778057607,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/missing.txt\n"}
+,{"stream_name":"stdout","time":24.778061431,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/nslt_100.json\n"}
+,{"stream_name":"stdout","time":24.778065721,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/nslt_1000.json\n"}
+,{"stream_name":"stdout","time":24.778069824,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/nslt_2000.json\n"}
+,{"stream_name":"stdout","time":24.778073772,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/nslt_300.json\n"}
+,{"stream_name":"stdout","time":24.778077457,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/wlasl_class_list.txt\n"}
+,{"stream_name":"stdout","time":24.778081036,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00335.mp4\n"}
+,{"stream_name":"stdout","time":24.778084502,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00336.mp4\n"}
+,{"stream_name":"stdout","time":24.778099013,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00338.mp4\n"}
+,{"stream_name":"stdout","time":24.778102433,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00339.mp4\n"}
+,{"stream_name":"stdout","time":24.778107776,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00341.mp4\n"}
+,{"stream_name":"stdout","time":24.778115287,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00376.mp4\n"}
+,{"stream_name":"stdout","time":24.778117711,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00377.mp4\n"}
+,{"stream_name":"stdout","time":24.778120006,"data":"/kaggle/input/datasets/risangbaskoro/wlasl-processed/videos/00381.mp4\n"}
+,{"stream_name":"stdout","time":24.7781344,"data":"\n"}
+,{"stream_name":"stdout","time":24.778136748,"data":"DATASET VERIFICATION COMPLETED!\n"}
+,{"stream_name":"stdout","time":24.912296419,"data":"========== ASL ALPHABET PATH CONFIGURATION ==========\n"}
+,{"stream_name":"stdout","time":24.912329359,"data":"Dataset root: /kaggle/input/datasets/grassknoted/asl-alphabet\n"}
+,{"stream_name":"stdout","time":24.912333678,"data":"Training path: /kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_train/asl_alphabet_train\n"}
+,{"stream_name":"stdout","time":24.91233855,"data":"Testing path: /kaggle/input/datasets/grassknoted/asl-alphabet/asl_alphabet_test/asl_alphabet_test\n"}
+,{"stream_name":"stdout","time":24.912342129,"data":"\n"}
+,{"stream_name":"stdout","time":24.912345771,"data":"Training directory exists: True\n"}
+,{"stream_name":"stdout","time":24.912349221,"data":"Testing directory exists: True\n"}
+,{"stream_name":"stdout","time":24.912352451,"data":"\n"}
+,{"stream_name":"stdout","time":24.912355473,"data":"Training classes:\n"}
+,{"stream_name":"stdout","time":24.912359467,"data":"['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'del', 'nothing', 'space']\n"}
+,{"stream_name":"stdout","time":24.91236341,"data":"\n"}
+,{"stream_name":"stdout","time":24.912366451,"data":"Testing samples:\n"}
+,{"stream_name":"stdout","time":24.912369751,"data":"['A_test.jpg', 'B_test.jpg', 'C_test.jpg', 'D_test.jpg', 'E_test.jpg', 'F_test.jpg', 'G_test.jpg', 'H_test.jpg', 'I_test.jpg', 'J_test.jpg']\n"}
+,{"stream_name":"stdout","time":24.912373727,"data":"\n"}
+,{"stream_name":"stdout","time":24.912376613,"data":"CELL 5 PASSED!\n"}
+,{"stream_name":"stdout","time":24.97918564,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":24.979215058,"data":"ASL ALPHABET DATASET\n"}
+,{"stream_name":"stdout","time":24.979220384,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":24.979224097,"data":"\n"}
+,{"stream_name":"stdout","time":24.979227774,"data":"Folder: asl_alphabet_train\n"}
+,{"stream_name":"stdout","time":24.979231072,"data":"Exists: True\n"}
+,{"stream_name":"stdout","time":24.979234274,"data":"Contents: ['asl_alphabet_train']\n"}
+,{"stream_name":"stdout","time":24.979237542,"data":"Number of classes: 29\n"}
+,{"stream_name":"stdout","time":24.9792408,"data":"Class names: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'del', 'nothing', 'space']\n"}
+,{"stream_name":"stdout","time":24.979244472,"data":"\n"}
+,{"stream_name":"stdout","time":24.97924751,"data":"Images per class:\n"}
+,{"stream_name":"stdout","time":24.979250721,"data":"A : 3000\n"}
+,{"stream_name":"stdout","time":24.979254039,"data":"B : 3000\n"}
+,{"stream_name":"stdout","time":24.979257138,"data":"C : 3000\n"}
+,{"stream_name":"stdout","time":24.979260174,"data":"D : 3000\n"}
+,{"stream_name":"stdout","time":24.97926321,"data":"E : 3000\n"}
+,{"stream_name":"stdout","time":24.979266303,"data":"F : 3000\n"}
+,{"stream_name":"stdout","time":24.97926941,"data":"G : 3000\n"}
+,{"stream_name":"stdout","time":24.97927247,"data":"H : 3000\n"}
+,{"stream_name":"stdout","time":24.97927548,"data":"I : 3000\n"}
+,{"stream_name":"stdout","time":24.979278521,"data":"J : 3000\n"}
+,{"stream_name":"stdout","time":24.979281568,"data":"K : 3000\n"}
+,{"stream_name":"stdout","time":24.97930239,"data":"L : 3000\n"}
+,{"stream_name":"stdout","time":24.979304847,"data":"M : 3000\n"}
+,{"stream_name":"stdout","time":24.979306928,"data":"N : 3000\n"}
+,{"stream_name":"stdout","time":24.979309093,"data":"O : 3000\n"}
+,{"stream_name":"stdout","time":24.979311211,"data":"P : 3000\n"}
+,{"stream_name":"stdout","time":24.979313284,"data":"Q : 3000\n"}
+,{"stream_name":"stdout","time":24.979315361,"data":"R : 3000\n"}
+,{"stream_name":"stdout","time":24.979317425,"data":"S : 3000\n"}
+,{"stream_name":"stdout","time":24.979320037,"data":"T : 3000\n"}
+,{"stream_name":"stdout","time":24.979322134,"data":"U : 3000\n"}
+,{"stream_name":"stdout","time":24.979324277,"data":"V : 3000\n"}
+,{"stream_name":"stdout","time":24.979326356,"data":"W : 3000\n"}
+,{"stream_name":"stdout","time":24.979328508000002,"data":"X : 3000\n"}
+,{"stream_name":"stdout","time":24.97933058,"data":"Y : 3000\n"}
+,{"stream_name":"stdout","time":24.979332965,"data":"Z : 3000\n"}
+,{"stream_name":"stdout","time":24.979335039,"data":"del : 3000\n"}
+,{"stream_name":"stdout","time":24.979337158,"data":"nothing : 3000\n"}
+,{"stream_name":"stdout","time":24.979339345,"data":"space : 3000\n"}
+,{"stream_name":"stdout","time":24.979341473,"data":"\n"}
+,{"stream_name":"stdout","time":24.97934359,"data":"Folder: asl_alphabet_test\n"}
+,{"stream_name":"stdout","time":25.110362604,"data":"Exists: True\n"}
+,{"stream_name":"stdout","time":25.110395696,"data":"Contents: ['asl_alphabet_test']\n"}
+,{"stream_name":"stdout","time":25.110400648,"data":"Number of classes: 28\n"}
+,{"stream_name":"stdout","time":25.110404502,"data":"Class names: ['A_test.jpg', 'B_test.jpg', 'C_test.jpg', 'D_test.jpg', 'E_test.jpg', 'F_test.jpg', 'G_test.jpg', 'H_test.jpg', 'I_test.jpg', 'J_test.jpg', 'K_test.jpg', 'L_test.jpg', 'M_test.jpg', 'N_test.jpg', 'O_test.jpg', 'P_test.jpg', 'Q_test.jpg', 'R_test.jpg', 'S_test.jpg', 'T_test.jpg', 'U_test.jpg', 'V_test.jpg', 'W_test.jpg', 'X_test.jpg', 'Y_test.jpg', 'Z_test.jpg', 'nothing_test.jpg', 'space_test.jpg']\n"}
+,{"stream_name":"stdout","time":25.110410894,"data":"\n"}
+,{"stream_name":"stdout","time":25.110414642,"data":"Images per class:\n"}
+,{"stream_name":"stdout","time":25.110418496,"data":"\n"}
+,{"stream_name":"stdout","time":25.110422302,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":25.110426148,"data":"WLASL DATASET\n"}
+,{"stream_name":"stdout","time":25.11042947,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":25.46275052,"data":"Annotation type: \u003cclass 'list'\u003e\n"}
+,{"stream_name":"stdout","time":25.462785029,"data":"Total gloss entries: 2000\n"}
+,{"stream_name":"stdout","time":25.462789254,"data":"\n"}
+,{"stream_name":"stdout","time":25.462792466,"data":"First annotation:\n"}
+,{"stream_name":"stdout","time":25.462795748,"data":"{\n"}
+,{"stream_name":"stdout","time":25.462798935,"data":"  \"gloss\": \"book\",\n"}
+,{"stream_name":"stdout","time":25.462802414,"data":"  \"instances\": [\n"}
+,{"stream_name":"stdout","time":25.462805753,"data":"    {\n"}
+,{"stream_name":"stdout","time":25.46280901,"data":"      \"bbox\": [\n"}
+,{"stream_name":"stdout","time":25.462812232,"data":"        385,\n"}
+,{"stream_name":"stdout","time":25.462815417,"data":"        37,\n"}
+,{"stream_name":"stdout","time":25.462818474,"data":"        885,\n"}
+,{"stream_name":"stdout","time":25.462821551,"data":"        720\n"}
+,{"stream_name":"stdout","time":25.462824588,"data":"      ],\n"}
+,{"stream_name":"stdout","time":25.462847392,"data":"      \"fps\": 25,\n"}
+,{"stream_name":"stdout","time":25.462866789,"data":"      \"frame_end\": -1,\n"}
+,{"stream_name":"stdout","time":25.462870718,"data":"      \"frame_start\": 1,\n"}
+,{"stream_name":"stdout","time":25.462874643,"data":"      \"instance_id\": 0,\n"}
+,{"stream_name":"stdout","time":25.462878533,"data":"      \"signer_id\": 118,\n"}
+,{"stream_name":"stdout","time":25.462882512,"data":"      \"source\": \"aslbrick\",\n"}
+,{"stream_name":"stdout","time":25.462886275,"data":"      \"split\": \"train\",\n"}
+,{"stream_name":"stdout","time":25.462889658,"data":"      \"url\": \"http://aslbricks.org/New/ASL-Videos/book.mp4\",\n"}
+,{"stream_name":"stdout","time":25.462893209,"data":"      \"variation_id\": 0,\n"}
+,{"stream_name":"stdout","time":25.462896442999998,"data":"      \"video_id\": \"69241\"\n"}
+,{"stream_name":"stdout","time":25.462899559,"data":"    },\n"}
+,{"stream_name":"stdout","time":25.462902437,"data":"    {\n"}
+,{"stream_name":"stdout","time":25.46290549,"data":"      \"bbox\": [\n"}
+,{"stream_name":"stdout","time":25.462909113,"data":"        190,\n"}
+,{"stream_name":"stdout","time":25.462912641,"data":"        25,\n"}
+,{"stream_name":"stdout","time":25.462915784,"data":"        489,\n"}
+,{"stream_name":"stdout","time":25.462918863,"data":"        370\n"}
+,{"stream_name":"stdout","time":25.462921965,"data":"      ],\n"}
+,{"stream_name":"stdout","time":25.46292498,"data":"      \"fps\": 25,\n"}
+,{"stream_name":"stdout","time":25.462928283,"data":"      \"frame_end\": -1,\n"}
+,{"stream_name":"stdout","time":25.462931467,"data":"      \"frame_start\": 1,\n"}
+,{"stream_name":"stdout","time":25.462934705,"data":"      \"instance_id\": 1,\n"}
+,{"stream_name":"stdout","time":25.462937863,"data":"      \"signer_id\": 90,\n"}
+,{"stream_name":"stdout","time":25.462945847,"data":"      \"source\": \"aslsignbank\",\n"}
+,{"stream_name":"stdout","time":25.462949001,"data":"      \"split\": \"train\",\n"}
+,{"stream_name":"stdout","time":25.462984977,"data":"      \"url\": \"https://aslsignbank.haskins.yale.edu/dictionary/protected_media/glossvideo/ASL/BO/BOOK-418.mp4\",\n"}
+,{"stream_name":"stdout","time":25.462989744,"data":"      \"variation_id\": 0,\n"}
+,{"stream_name":"stdout","time":25.462994025,"data":"      \"video_id\": \"65225\"\n"}
+,{"stream_name":"stdout","time":25.462998181,"data":"    },\n"}
+,{"stream_name":"stdout","time":25.463002122,"data":"    {\n"}
+,{"stream_name":"stdout","time":25.463005507,"data":"      \"bbox\": [\n"}
+,{"stream_name":"stdout","time":25.463008854,"data":"        262,\n"}
+,{"stream_name":"stdout","time":25.463012105,"data":"        1,\n"}
+,{"stream_name":"stdout","time":25.463015493,"data":"        652,\n"}
+,{"stream_name":"stdout","time":25.463018719,"data":"        480\n"}
+,{"stream_name":"stdout","time":25.463022033,"data":"      ],\n"}
+,{"stream_name":"stdout","time":25.463025371,"data":"      \"fps\": 25,\n"}
+,{"stream_name":"stdout","time":25.463028724,"data":"      \"frame_end\": -1,\n"}
+,{"stream_name":"stdout","time":25.463032122,"data":"      \"frame_start\": 1,\n"}
+,{"stream_name":"stdout","time":25.463035454,"data":"      \"instance_id\": 2,\n"}
+,{"stream_name":"stdout","time":25.463038856,"data":"      \"signer_id\": 110,\n"}
+,{"stream_name":"stdout","time":25.463042155,"data":"      \"source\": \"valencia-asl\",\n"}
+,{"stream_name":"stdout","time":25.463045716,"data":"      \"split\": \"train\",\n"}
+,{"stream_name":"stdout","time":25.46304918,"data":"      \"url\": \"https://www.youtube.com/watch?v=0UsjUE-TXns\",\n"}
+,{"stream_name":"stdout","time":25.463059895,"data":"      \"variation_id\": 0,\n"}
+,{"stream_name":"stdout","time":25.463067222,"data":"      \"video_id\": \"68011\"\n"}
+,{"stream_name":"stdout","time":25.463081805,"data":"    },\n"}
+,{"stream_name":"stdout","time":25.463085583,"data":"    {\n"}
+,{"stream_name":"stdout","time":25.463089557,"data":"      \"bbox\": [\n"}
+,{"stream_name":"stdout","time":25.463093137,"data":"        123,\n"}
+,{"stream_name":"stdout","time":25.463097147,"data":"        19,\n"}
+,{"stream_name":"stdout","time":25.463100857,"data":"        516,\n"}
+,{"stream_name":"stdout","time":25.463104202,"data":"        358\n"}
+,{"stream_name":"stdout","time":25.463107506,"data":"      ],\n"}
+,{"stream_name":"stdout","time":25.463110747,"data":"      \"fps\": 25,\n"}
+,{"stream_name":"stdout","time":25.463114059,"data":"      \"frame_end\": 60,\n"}
+,{"stream_name":"stdout","time":25.46311751,"data":"      \"frame_start\": 1,\n"}
+,{"stream_name":"stdout","time":25.463120893,"data":"      \"instance_id\": 3,\n"}
+,{"stream_name":"stdout","time":25.463124354,"data":"      \"signer_id\": 113,\n"}
+,{"stream_name":"stdout","time":25.463127731,"data":"      \"source\": \"lillybauer\",\n"}
+,{"stream_name":"stdout","time":25.463131204,"data":"      \"split\": \"train\",\n"}
+,{"stream_name":"stdout","time":25.463134641,"data":"      \"url\": \"https://www.youtube.com/watch?v=1QOYOZ3g-aY\",\n"}
+,{"stream_name":"stdout","time":25.463138233,"data":"      \"variation_id\": 0,\n"}
+,{"stream_name":"stdout","time":25.463141541,"data":"      \"video_id\": \"68208\"\n"}
+,{"stream_name":"stdout","time":25.463145083,"data":"    },\n"}
+,{"stream_name":"stdout","time":25.463148511,"data":"    {\n"}
+,{"stream_name":"stdout","time":25.463151897,"data":"      \"bbox\": [\n"}
+,{"stream_name":"stdout","time":25.463157184,"data":"        95,\n"}
+,{"stream_name":"stdout","time":25.463163894,"data":"        0,\n"}
+,{"stream_name":"stdout","time":25.463177805,"data":"        1180,\n"}
+,{"stream_name":"stdout","time":25.463181758,"data":"        720\n"}
+,{"stream_name":"stdout","time":25.463185746,"data":"      ],\n"}
+,{"stream_name":"stdout","time":25.463189535,"data":"      \"fps\": 25,\n"}
+,{"stream_name":"stdout","time":25.463193584,"data":"      \"frame_end\": -1,\n"}
+,{"stream_name":"stdout","time":25.463197476,"data":"      \"frame_start\": 1,\n"}
+,{"stream_name":"stdout","time":25.46320084,"data":"      \"instance_id\": 4,\n"}
+,{"stream_name":"stdout","time":25.463204247,"data":"      \"signer_id\": 109,\n"}
+,{"stream_name":"stdout","time":25.463207623,"data":"      \"source\": \"valencia-asl\",\n"}
+,{"stream_name":"stdout","time":25.463211167,"data":"      \"split\": \"train\",\n"}
+,{"stream_name":"stdout","time":25.463214589,"data":"      \"url\": \"https://www.youtube.com/watch?v=aGtIHKEdCds\",\n"}
+,{"stream_name":"stdout","time":25.463218209,"data":"      \"variation_id\": 0,\n"}
+,{"stream_name":"stdout","time":25.463221511,"data":"      \"video_id\": \"68012\"\n"}
+,{"stream_name":"stdout","time":25.463225002,"data":"    },\n"}
+,{"stream_name":"stdout","time":25.463228279,"data":"    {\n"}
+,{"stream_name":"stdout","time":25.463231558,"data":"      \"bbox\": [\n"}
+,{"stream_name":"stdout","time":25.463234998,"data":"        110,\n"}
+,{"stream_name":"stdout","time":25.463238321,"data":"        25,\n"}
+,{"stream_name":"stdout","time":25.463243175,"data":"        274,\n"}
+,{"stream_name":"stdout","time":25.463252327,"data":"        240\n"}
+,{"stream_name":"stdout","time":25.463259395,"data":"      ],\n"}
+,{"stream_name":"stdout","time":25.463262486,"data":"    \n"}
+,{"stream_name":"stdout","time":25.463277171,"data":"\n"}
+,{"stream_name":"stdout","time":25.463281142,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":25.463285537,"data":"NSLT 100 ANNOTATIONS\n"}
+,{"stream_name":"stdout","time":25.463289686,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":25.463293869,"data":"Total annotation entries: 2038\n"}
+,{"stream_name":"stdout","time":25.463297317,"data":"First video ID: 05237\n"}
+,{"stream_name":"stdout","time":25.463300569,"data":"First annotation:\n"}
+,{"stream_name":"stdout","time":25.463303859,"data":"{\n"}
+,{"stream_name":"stdout","time":25.463307055,"data":"  \"subset\": \"train\",\n"}
+,{"stream_name":"stdout","time":25.463310442,"data":"  \"action\": [\n"}
+,{"stream_name":"stdout","time":25.463313845,"data":"    77,\n"}
+,{"stream_name":"stdout","time":25.46331716,"data":"    1,\n"}
+,{"stream_name":"stdout","time":25.463320334,"data":"    55\n"}
+,{"stream_name":"stdout","time":25.463323557,"data":"  ]\n"}
+,{"stream_name":"stdout","time":25.463326801,"data":"}\n"}
+,{"stream_name":"stdout","time":25.463329982,"data":"\n"}
+,{"stream_name":"stdout","time":25.463333178,"data":"Total class-list lines: 2000\n"}
+,{"stream_name":"stdout","time":25.463336468,"data":"First 20 classes:\n"}
+,{"stream_name":"stdout","time":25.463339754,"data":"0\tbook\n"}
+,{"stream_name":"stdout","time":25.463343108,"data":"1\tdrink\n"}
+,{"stream_name":"stdout","time":25.463346414,"data":"2\tcomputer\n"}
+,{"stream_name":"stdout","time":25.463351449,"data":"3\tbefore\n"}
+,{"stream_name":"stdout","time":25.463366592,"data":"4\tchair\n"}
+,{"stream_name":"stdout","time":25.463381324,"data":"5\tgo\n"}
+,{"stream_name":"stdout","time":25.463385358,"data":"6\tclothes\n"}
+,{"stream_name":"stdout","time":25.463389427,"data":"7\twho\n"}
+,{"stream_name":"stdout","time":25.463393373,"data":"8\tcandy\n"}
+,{"stream_name":"stdout","time":25.463397382,"data":"9\tcousin\n"}
+,{"stream_name":"stdout","time":25.46340073,"data":"10\tdeaf\n"}
+,{"stream_name":"stdout","time":25.463404075,"data":"11\tfine\n"}
+,{"stream_name":"stdout","time":25.463407278,"data":"12\thelp\n"}
+,{"stream_name":"stdout","time":25.463410565,"data":"13\tno\n"}
+,{"stream_name":"stdout","time":25.463413863,"data":"14\tthin\n"}
+,{"stream_name":"stdout","time":25.463417257,"data":"15\twalk\n"}
+,{"stream_name":"stdout","time":25.46342052,"data":"16\tyear\n"}
+,{"stream_name":"stdout","time":25.463423755,"data":"17\tyes\n"}
+,{"stream_name":"stdout","time":25.463427006,"data":"18\tall\n"}
+,{"stream_name":"stdout","time":25.463430243,"data":"19\tblack\n"}
+,{"stream_name":"stdout","time":25.463433603,"data":"\n"}
+,{"stream_name":"stdout","time":25.46343688,"data":"\n"}
+,{"stream_name":"stdout","time":25.463440057,"data":"Total available videos: 11980\n"}
+,{"stream_name":"stdout","time":25.46344355,"data":"Sample videos: ['00335.mp4', '00336.mp4', '00338.mp4', '00339.mp4', '00341.mp4', '00376.mp4', '00377.mp4', '00381.mp4', '00382.mp4', '00384.mp4']\n"}
+,{"stream_name":"stdout","time":25.463447378,"data":"\n"}
+,{"stream_name":"stdout","time":25.463450636,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":25.463468074,"data":"CELL 5 INSPECTION COMPLETED\n"}
+,{"stream_name":"stdout","time":25.463472652,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":27.964060848,"data":"Total images: 87000\n"}
+,{"stream_name":"stdout","time":27.964091838,"data":"Total classes: 29\n"}
+,{"stream_name":"stdout","time":28.19555461,"data":"\n"}
+,{"stream_name":"stdout","time":28.195583524,"data":"========== SPLIT SUMMARY ==========\n"}
+,{"stream_name":"stdout","time":28.19558868,"data":"Training: 60900\n"}
+,{"stream_name":"stdout","time":28.195592573,"data":"Validation: 13050\n"}
+,{"stream_name":"stdout","time":28.195596336,"data":"Testing: 13050\n"}
+,{"stream_name":"stdout","time":28.19559938,"data":"\n"}
+,{"stream_name":"stdout","time":28.195602561,"data":"Training images per class:\n"}
+,{"stream_name":"stdout","time":28.195607623,"data":"label\n"}
+,{"stream_name":"stdout","time":28.195615389,"data":"A          2100\n"}
+,{"stream_name":"stdout","time":28.195617589,"data":"B          2100\n"}
+,{"stream_name":"stdout","time":28.195619695,"data":"C          2100\n"}
+,{"stream_name":"stdout","time":28.19562188,"data":"D          2100\n"}
+,{"stream_name":"stdout","time":28.195623997,"data":"E          2100\n"}
+,{"stream_name":"stdout","time":28.195626116,"data":"F          2100\n"}
+,{"stream_name":"stdout","time":28.195628238,"data":"G          2100\n"}
+,{"stream_name":"stdout","time":28.195630432,"data":"H          2100\n"}
+,{"stream_name":"stdout","time":28.195632528,"data":"I          2100\n"}
+,{"stream_name":"stdout","time":28.195634613,"data":"J          2100\n"}
+,{"stream_name":"stdout","time":28.195636719,"data":"K          2100\n"}
+,{"stream_name":"stdout","time":28.195638895,"data":"L          2100\n"}
+,{"stream_name":"stdout","time":28.195640992,"data":"M          2100\n"}
+,{"stream_name":"stdout","time":28.195643082,"data":"N          2100\n"}
+,{"stream_name":"stdout","time":28.195645172,"data":"O          2100\n"}
+,{"stream_name":"stdout","time":28.195647336,"data":"P          2100\n"}
+,{"stream_name":"stdout","time":28.195649422,"data":"Q          2100\n"}
+,{"stream_name":"stdout","time":28.195651515,"data":"R          2100\n"}
+,{"stream_name":"stdout","time":28.195653987,"data":"S          2100\n"}
+,{"stream_name":"stdout","time":28.19567462,"data":"T          2100\n"}
+,{"stream_name":"stdout","time":28.195680636,"data":"U          2100\n"}
+,{"stream_name":"stdout","time":28.195699423,"data":"V          2100\n"}
+,{"stream_name":"stdout","time":28.195703173,"data":"W          2100\n"}
+,{"stream_name":"stdout","time":28.195706338,"data":"X          2100\n"}
+,{"stream_name":"stdout","time":28.195709454,"data":"Y          2100\n"}
+,{"stream_name":"stdout","time":28.1957126,"data":"Z          2100\n"}
+,{"stream_name":"stdout","time":28.195715769,"data":"del        2100\n"}
+,{"stream_name":"stdout","time":28.195720524,"data":"nothing    2100\n"}
+,{"stream_name":"stdout","time":28.19572681,"data":"space      2100\n"}
+,{"stream_name":"stdout","time":28.19572906,"data":"Name: count, dtype: int64\n"}
+,{"stream_name":"stdout","time":28.195731217,"data":"\n"}
+,{"stream_name":"stdout","time":28.195733414,"data":"CSV files saved in: /kaggle/working/ASL_Project/asl_alphabet\n"}
+,{"stream_name":"stdout","time":28.195735677,"data":"\n"}
+,{"stream_name":"stdout","time":28.195737784,"data":"CELL 6 COMPLETED SUCCESSFULLY!\n"}
+,{"stream_name":"stdout","time":34.379406347,"data":"Selected device: cuda:0\n"}
+,{"stream_name":"stdout","time":34.379490066,"data":"\n"}
+,{"stream_name":"stdout","time":34.379496176,"data":"Number of classes: 29\n"}
+,{"stream_name":"stdout","time":34.379501741,"data":"Class mapping: {'A': 0, 'B': 1, 'C': 2, 'D': 3, 'E': 4, 'F': 5, 'G': 6, 'H': 7, 'I': 8, 'J': 9, 'K': 10, 'L': 11, 'M': 12, 'N': 13, 'O': 14, 'P': 15, 'Q': 16, 'R': 17, 'S': 18, 'T': 19, 'U': 20, 'V': 21, 'W': 22, 'X': 23, 'Y': 24, 'Z': 25, 'del': 26, 'nothing': 27, 'space': 28}\n"}
+,{"stream_name":"stdout","time":34.379508473,"data":"\n"}
+,{"stream_name":"stdout","time":34.379511987,"data":"Training dataset: 60900\n"}
+,{"stream_name":"stdout","time":34.379515391,"data":"Validation dataset: 13050\n"}
+,{"stream_name":"stdout","time":34.37951877,"data":"Testing dataset: 13050\n"}
+,{"stream_name":"stdout","time":40.232825485,"data":"\n"}
+,{"stream_name":"stdout","time":40.232865375,"data":"========== DATALOADER TEST ==========\n"}
+,{"stream_name":"stdout","time":40.232868868,"data":"Image shape: torch.Size([64, 3, 224, 224])\n"}
+,{"stream_name":"stdout","time":40.232871439,"data":"Labels shape: torch.Size([64])\n"}
+,{"stream_name":"stdout","time":40.232873934,"data":"Image dtype: torch.float32\n"}
+,{"stream_name":"stdout","time":40.232876246000004,"data":"Label dtype: torch.int64\n"}
+,{"stream_name":"stdout","time":40.232878618,"data":"\n"}
+,{"stream_name":"stdout","time":40.232880838,"data":"GPU transfer successful!\n"}
+,{"stream_name":"stdout","time":40.232883646,"data":"Image device: cuda:0\n"}
+,{"stream_name":"stdout","time":40.232899339,"data":"Label device: cuda:0\n"}
+,{"stream_name":"stdout","time":40.835143259,"data":"\n"}
+,{"stream_name":"stdout","time":40.835169113,"data":"CELL 7 COMPLETED SUCCESSFULLY!\n"}
+,{"stream_name":"stdout","time":41.183736257,"data":"Downloading: \"https://download.pytorch.org/models/resnet18-f37072fd.pth\" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth\n"}
+,{"stream_name":"stderr","time":41.184690885,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":41.286509678,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\r 18%|█▊        | 7.88M/44.7M [00:00\u003c00:00, 82.1MB/s]\n"}
+,{"stream_name":"stderr","time":41.385989249,"data":"\r 18%|█▊        | 7.88M/44.7M [00:00\u003c00:00, 82.1MB/s]\r 73%|███████▎  | 32.6M/44.7M [00:00\u003c00:00, 186MB/s] \n"}
+,{"stream_name":"stderr","time":41.435140318,"data":"\r 73%|███████▎  | 32.6M/44.7M [00:00\u003c00:00, 186MB/s] \r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 187MB/s]\n"}
+,{"stream_name":"stderr","time":41.486820941,"data":"\r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 187MB/s]\n"}
+,{"stream_name":"stderr","time":41.486852453,"data":"\n"}
+,{"stream_name":"stderr","time":41.486855739,"data":"\n"}
+,{"stream_name":"stdout","time":41.707088552,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":41.707153109,"data":"ASL RESNET18 MODEL\n"}
+,{"stream_name":"stdout","time":41.707159286,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":41.707164012,"data":"Architecture: ResNet18\n"}
+,{"stream_name":"stdout","time":41.707167929,"data":"Pretrained weights: ImageNet\n"}
+,{"stream_name":"stdout","time":41.707171726,"data":"Number of classes: 29\n"}
+,{"stream_name":"stdout","time":41.707175559,"data":"Input image size: 224\n"}
+,{"stream_name":"stdout","time":41.707180108,"data":"Total parameters: 11,191,389\n"}
+,{"stream_name":"stdout","time":41.707198178,"data":"Trainable parameters: 11,191,389\n"}
+,{"stream_name":"stdout","time":41.70720259,"data":"Device: cuda:0\n"}
+,{"stream_name":"stdout","time":41.707206903,"data":"\n"}
+,{"stream_name":"stdout","time":41.707211058,"data":"Loss function: CrossEntropyLoss()\n"}
+,{"stream_name":"stdout","time":41.70721565,"data":"Optimizer: AdamW\n"}
+,{"stream_name":"stdout","time":41.707219455,"data":"Learning rate: 0.0001\n"}
+,{"stream_name":"stdout","time":41.7072233,"data":"Scheduler: ReduceLROnPlateau\n"}
+,{"stream_name":"stdout","time":45.087926044,"data":"\n"}
+,{"stream_name":"stdout","time":45.087961508,"data":"========== FORWARD PASS TEST ==========\n"}
+,{"stream_name":"stdout","time":45.0879681,"data":"Input shape: torch.Size([2, 3, 224, 224])\n"}
+,{"stream_name":"stdout","time":45.087973036,"data":"Output shape: torch.Size([2, 29])\n"}
+,{"stream_name":"stdout","time":45.087977644,"data":"Expected output shape: (2, 29)\n"}
+,{"stream_name":"stdout","time":45.087982121,"data":"\n"}
+,{"stream_name":"stdout","time":45.087987119,"data":"MODEL CREATED AND VERIFIED SUCCESSFULLY!\n"}
+,{"stream_name":"stdout","time":45.511943743,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":45.511977021999996,"data":"STARTING ASL ALPHABET MODEL TRAINING\n"}
+,{"stream_name":"stdout","time":45.511982706,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":45.511987188,"data":"Device: cuda:0\n"}
+,{"stream_name":"stdout","time":45.511991541,"data":"Epochs: 10\n"}
+,{"stream_name":"stdout","time":45.511996196,"data":"Batch size: 64\n"}
+,{"stream_name":"stdout","time":45.512000785,"data":"Mixed precision: True\n"}
+,{"stream_name":"stdout","time":5241.041803302,"data":"\n"}
+,{"stream_name":"stdout","time":5241.041851565,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":5241.041858121,"data":"EPOCH 1/10\n"}
+,{"stream_name":"stdout","time":5241.041862664,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":5241.041867718,"data":"Training Loss:      0.1575\n"}
+,{"stream_name":"stdout","time":5241.041872971,"data":"Training Accuracy:  96.85%\n"}
+,{"stream_name":"stdout","time":5241.041878261,"data":"Validation Loss:    0.0274\n"}
+,{"stream_name":"stdout","time":5241.041883967,"data":"Validation Accuracy:99.20%\n"}
+,{"stream_name":"stdout","time":5241.041888586,"data":"Learning Rate:      0.0001000\n"}
+,{"stream_name":"stdout","time":5241.041893502,"data":"Time:               86.59 minutes\n"}
+,{"stream_name":"stdout","time":5241.041897952,"data":"Best model checkpoint saved!\n"}
+,{"stream_name":"stdout","time":5634.119443634,"data":"\n"}
+,{"stream_name":"stdout","time":5634.119503767,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":5634.11951154,"data":"EPOCH 2/10\n"}
+,{"stream_name":"stdout","time":5634.11951662,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":5634.119521718,"data":"Training Loss:      0.0036\n"}
+,{"stream_name":"stdout","time":5634.119525929,"data":"Training Accuracy:  99.97%\n"}
+,{"stream_name":"stdout","time":5634.119529869,"data":"Validation Loss:    0.0003\n"}
+,{"stream_name":"stdout","time":5634.11953389,"data":"Validation Accuracy:100.00%\n"}
+,{"stream_name":"stdout","time":5634.11953793,"data":"Learning Rate:      0.0001000\n"}
+,{"stream_name":"stdout","time":5634.119542088,"data":"Time:               6.55 minutes\n"}
+,{"stream_name":"stdout","time":5634.119559448,"data":"Best model checkpoint saved!\n"}
+,{"stream_name":"stdout","time":6026.346190007,"data":"\n"}
+,{"stream_name":"stdout","time":6026.346228749,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":6026.346235117,"data":"EPOCH 3/10\n"}
+,{"stream_name":"stdout","time":6026.346239941,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":6026.346245044,"data":"Training Loss:      0.0074\n"}
+,{"stream_name":"stdout","time":6026.346249886,"data":"Training Accuracy:  99.86%\n"}
+,{"stream_name":"stdout","time":6026.346254175,"data":"Validation Loss:    0.0011\n"}
+,{"stream_name":"stdout","time":6026.346257887,"data":"Validation Accuracy:99.99%\n"}
+,{"stream_name":"stdout","time":6026.346261894,"data":"Learning Rate:      0.0001000\n"}
+,{"stream_name":"stdout","time":6026.346265932,"data":"Time:               6.53 minutes\n"}
+,{"stream_name":"stdout","time":6417.563272909,"data":"\n"}
+,{"stream_name":"stdout","time":6417.563349781,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":6417.563356274,"data":"EPOCH 4/10\n"}
+,{"stream_name":"stdout","time":6417.563360224,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":6417.563364374,"data":"Training Loss:      0.0029\n"}
+,{"stream_name":"stdout","time":6417.563368054,"data":"Training Accuracy:  99.95%\n"}
+,{"stream_name":"stdout","time":6417.563372166,"data":"Validation Loss:    0.0004\n"}
+,{"stream_name":"stdout","time":6417.563375807,"data":"Validation Accuracy:99.99%\n"}
+,{"stream_name":"stdout","time":6417.563384103,"data":"Learning Rate:      0.0001000\n"}
+,{"stream_name":"stdout","time":6417.563575805,"data":"Time:               6.52 minutes\n"}
+,{"stream_name":"stdout","time":6809.677761209,"data":"\n"}
+,{"stream_name":"stdout","time":6809.677802098,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":6809.677808056,"data":"EPOCH 5/10\n"}
+,{"stream_name":"stdout","time":6809.677812354,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":6809.677816869,"data":"Training Loss:      0.0036\n"}
+,{"stream_name":"stdout","time":6809.677821313,"data":"Training Accuracy:  99.93%\n"}
+,{"stream_name":"stdout","time":6809.677825673,"data":"Validation Loss:    0.0002\n"}
+,{"stream_name":"stdout","time":6809.677830015,"data":"Validation Accuracy:99.99%\n"}
+,{"stream_name":"stdout","time":6809.677834388,"data":"Learning Rate:      0.0000500\n"}
+,{"stream_name":"stdout","time":6809.677838732,"data":"Time:               6.53 minutes\n"}
+,{"stream_name":"stdout","time":7233.540855741,"data":"\n"}
+,{"stream_name":"stdout","time":7233.540902019,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":7233.540908286,"data":"EPOCH 6/10\n"}
+,{"stream_name":"stdout","time":7233.540912601,"data":"=======================================================\n"}
+,{"stream_name":"stdout","time":7233.540918277,"data":"Training Loss:      0.0004\n"}
+,{"stream_name":"stdout","time":7233.540925283,"data":"Training Accuracy:  100.00%\n"}
+,{"stream_name":"stdout","time":7233.54092815,"data":"Validation Loss:    0.0000\n"}
+,{"stream_name":"stdout","time":7233.540930868,"data":"Validation Accuracy:100.00%\n"}
+,{"stream_name":"stdout","time":7233.540933744,"data":"Learning Rate:      0.0000500\n"}
+,{"stream_name":"stdout","time":7233.540936746,"data":"Time:               7.06 minutes\n"}
+,{"stream_name":"stdout","time":7233.540962309,"data":"\n"}
+,{"stream_name":"stdout","time":7233.540966666,"data":"Early stopping activated.\n"}
+,{"stream_name":"stdout","time":7233.540970408,"data":"\n"}
+,{"stream_name":"stdout","time":7233.540974092,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":7233.540977556,"data":"TRAINING COMPLETED\n"}
+,{"stream_name":"stdout","time":7233.540981356,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":7233.540985293,"data":"Best validation accuracy: 100.00%\n"}
+,{"stream_name":"stdout","time":7233.540988865,"data":"Best checkpoint: /kaggle/working/ASL_Project/checkpoints/asl_resnet18_best.pth\n"}
+,{"stream_name":"stdout","time":7233.540993043,"data":"Last checkpoint: /kaggle/working/ASL_Project/checkpoints/asl_resnet18_last.pth\n"}
+,{"stream_name":"stdout","time":7233.858734711,"data":"\n"}
+,{"stream_name":"stdout","time":7233.858776658,"data":"CELL 9 COMPLETED SUCCESSFULLY!\n"}
+,{"stream_name":"stdout","time":7234.277563276,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":7234.277606005,"data":"ASL ALPHABET MODEL EVALUATION\n"}
+,{"stream_name":"stdout","time":7234.277612048,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":7234.277615812,"data":"Checkpoint loaded successfully!\n"}
+,{"stream_name":"stdout","time":7234.277620162,"data":"Number of classes: 29\n"}
+,{"stream_name":"stdout","time":7234.277623539,"data":"Evaluation device: cuda:0\n"}
+,{"stream_name":"stdout","time":8259.175424404,"data":"\n"}
+,{"stream_name":"stdout","time":8259.175487908,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8259.175497665,"data":"FINAL TEST RESULTS\n"}
+,{"stream_name":"stdout","time":8259.175503655,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8259.175509073,"data":"Test Accuracy: 100.00%\n"}
+,{"stream_name":"stdout","time":8259.175514365,"data":"Test Loss: 0.000290\n"}
+,{"stream_name":"stdout","time":8259.175519625,"data":"Test Images: 13050\n"}
+,{"stream_name":"stdout","time":8259.17552481,"data":"\n"}
+,{"stream_name":"stdout","time":8259.175529828,"data":"CLASSIFICATION REPORT\n"}
+,{"stream_name":"stdout","time":8259.175535007,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8259.175540578,"data":"              precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":8259.175546266,"data":"\n"}
+,{"stream_name":"stdout","time":8259.175551557,"data":"           A       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175557397,"data":"           B       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175563061,"data":"           C       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175568608,"data":"           D       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175573881,"data":"           E       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175579085,"data":"           F       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175584561,"data":"           G       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175589962,"data":"           H       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175595535,"data":"           I       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175618454,"data":"           J       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175623773,"data":"           K       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.17562822,"data":"           L       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175632656,"data":"           M       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175637018,"data":"           N       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175641484,"data":"           O       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175645582,"data":"           P       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175649706,"data":"           Q       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.17565417,"data":"           R       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175658562,"data":"           S       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175662822,"data":"           T       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175667314,"data":"           U       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175693391,"data":"           V       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175701571,"data":"           W       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.175706194,"data":"           X       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.176002495,"data":"           Y       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.176082147,"data":"           Z       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.176154447,"data":"         del       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.17619701,"data":"     nothing       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.176302288,"data":"       space       1.00      1.00      1.00       450\n"}
+,{"stream_name":"stdout","time":8259.176370491,"data":"\n"}
+,{"stream_name":"stdout","time":8259.176447283,"data":"    accuracy                           1.00     13050\n"}
+,{"stream_name":"stdout","time":8259.176493303,"data":"   macro avg       1.00      1.00      1.00     13050\n"}
+,{"stream_name":"stdout","time":8259.176545934,"data":"weighted avg       1.00      1.00      1.00     13050\n"}
+,{"stream_name":"stdout","time":8259.176599009,"data":"\n"}
+,{"stream_name":"stdout","time":8262.374084705,"data":"\n"}
+,{"stream_name":"stdout","time":8262.374126326,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8262.374132087,"data":"EVALUATION COMPLETED SUCCESSFULLY\n"}
+,{"stream_name":"stdout","time":8262.374135384,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8262.374139448,"data":"Evaluation report: /kaggle/working/ASL_Project/reports/asl_evaluation.json\n"}
+,{"stream_name":"stdout","time":8262.37414376,"data":"Confusion matrix: /kaggle/working/ASL_Project/reports/asl_confusion_matrix.png\n"}
+,{"stream_name":"stdout","time":8262.374147499,"data":"Final test accuracy: 100.00%\n"}
+,{"stream_name":"stdout","time":8262.418904326,"data":"\n"}
+,{"stream_name":"stdout","time":8262.418940132,"data":"EVALUATION VALIDATION\n"}
+,{"stream_name":"stdout","time":8262.418945658,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8262.418959465,"data":"Prediction count: 13050\n"}
+,{"stream_name":"stdout","time":8262.418963071,"data":"Actual label count: 13050\n"}
+,{"stream_name":"stdout","time":8262.418966578,"data":"Correct predictions: 13050\n"}
+,{"stream_name":"stdout","time":8262.418970072,"data":"Incorrect predictions: 0\n"}
+,{"stream_name":"stdout","time":8262.418973468,"data":"Evaluation integrity check: PASSED\n"}
+,{"stream_name":"stdout","time":8262.568529362,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8262.568575208,"data":"ASL SINGLE IMAGE PREDICTION\n"}
+,{"stream_name":"stdout","time":8262.568581189,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8262.568585637,"data":"Model loaded successfully!\n"}
+,{"stream_name":"stdout","time":8262.568589778,"data":"Classes: 29\n"}
+,{"stream_name":"stdout","time":8262.568593268,"data":"Device: cuda:0\n"}
+,{"stream_name":"stdout","time":8262.570654677,"data":"\n"}
+,{"stream_name":"stdout","time":8262.57070756,"data":"Upload an ASL hand-sign image using the button above.\n"}
+,{"stream_name":"stdout","time":8263.244435161,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.244472061,"data":"ASL VIDEO SIGN RECOGNITION\n"}
+,{"stream_name":"stdout","time":8263.244477403,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.244481483,"data":"Model ready!\n"}
+,{"stream_name":"stdout","time":8263.244484964,"data":"Classes: 29\n"}
+,{"stream_name":"stdout","time":8263.244488743,"data":"Device: cuda:0\n"}
+,{"stream_name":"stdout","time":8263.246237792,"data":"\n"}
+,{"stream_name":"stdout","time":8263.246268415,"data":"Upload an ASL video to begin recognition.\n"}
+,{"stream_name":"stdout","time":8263.439067516,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.439105721,"data":"EXPORTING FINAL ASL MODEL\n"}
+,{"stream_name":"stdout","time":8263.439111278,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.459748627,"data":"\n"}
+,{"stream_name":"stdout","time":8263.459785406,"data":"MODEL EXPORT COMPLETED\n"}
+,{"stream_name":"stdout","time":8263.459790862,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.45979482,"data":"Model weights: /kaggle/working/ASL_Project/export/asl_resnet18_weights.pth\n"}
+,{"stream_name":"stdout","time":8263.459798664,"data":"Metadata: /kaggle/working/ASL_Project/export/asl_metadata.json\n"}
+,{"stream_name":"stdout","time":8263.459802344,"data":"Complete checkpoint: /kaggle/working/ASL_Project/export/asl_resnet18_complete.pth\n"}
+,{"stream_name":"stdout","time":8263.45980586,"data":"\n"}
+,{"stream_name":"stdout","time":8263.459809182,"data":"Exported files:\n"}
+,{"stream_name":"stdout","time":8263.45981263,"data":"asl_metadata.json (0.00 MB)\n"}
+,{"stream_name":"stdout","time":8263.45981695,"data":"asl_resnet18_complete.pth (128.20 MB)\n"}
+,{"stream_name":"stdout","time":8263.459820458,"data":"asl_resnet18_weights.pth (42.77 MB)\n"}
+,{"stream_name":"stdout","time":8263.459824034,"data":"\n"}
+,{"stream_name":"stdout","time":8263.45982706,"data":"Number of classes: 29\n"}
+,{"stream_name":"stdout","time":8263.459830376,"data":"Export verification: PASSED\n"}
+,{"stream_name":"stdout","time":8263.459833847,"data":"\n"}
+,{"stream_name":"stdout","time":8263.459837096,"data":"FINAL MODEL EXPORT SUCCESSFUL!\n"}
+,{"stream_name":"stdout","time":8263.659822035,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.659854896,"data":"STREAMLIT ENVIRONMENT VERIFICATION\n"}
+,{"stream_name":"stdout","time":8263.659861098,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.659865493,"data":"PyTorch: 2.11.0+cu130 - READY\n"}
+,{"stream_name":"stdout","time":8263.659869664,"data":"Torchvision: 0.26.0+cu130 - READY\n"}
+,{"stream_name":"stdout","time":8263.659873575,"data":"Streamlit: MISSING\n"}
+,{"stream_name":"stdout","time":8263.659877578,"data":"OpenCV: 4.14.0 - READY\n"}
+,{"stream_name":"stdout","time":8263.659881242,"data":"Pillow: 13.0.0 - READY\n"}
+,{"stream_name":"stdout","time":8263.65988693,"data":"NumPy: 2.1.3 - READY\n"}
+,{"stream_name":"stdout","time":8263.659895701,"data":"Matplotlib: 3.10.0 - READY\n"}
+,{"stream_name":"stdout","time":8263.6598985,"data":"JSON: 2.0.9 - READY\n"}
+,{"stream_name":"stdout","time":8263.659901155,"data":"\n"}
+,{"stream_name":"stdout","time":8263.659903918,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8263.659906798,"data":"Missing packages: ['streamlit']\n"}
+,{"stream_name":"stdout","time":8263.659909564,"data":"Installing missing packages...\n"}
+,{"stream_name":"stdout","time":8264.600395285,"data":"Collecting streamlit\n"}
+,{"stream_name":"stdout","time":8264.710280353,"data":"  Downloading streamlit-1.67.0-py3-none-any.whl.metadata (10 kB)\n"}
+,{"stream_name":"stdout","time":8264.734036365,"data":"Requirement already satisfied: altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (5.5.0)\n"}
+,{"stream_name":"stdout","time":8264.734813809,"data":"Requirement already satisfied: click\u003c9,\u003e=7.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (8.5.0)\n"}
+,{"stream_name":"stdout","time":8264.735717189,"data":"Requirement already satisfied: numpy\u003c3,\u003e=1.25.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.1.3)\n"}
+,{"stream_name":"stdout","time":8264.736508122,"data":"Requirement already satisfied: packaging\u003e=20 in /usr/local/lib/python3.13/dist-packages (from streamlit) (26.3)\n"}
+,{"stream_name":"stdout","time":8264.737372986,"data":"Requirement already satisfied: pandas\u003c4,\u003e=1.5.3 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.3.3)\n"}
+,{"stream_name":"stdout","time":8264.738297933,"data":"Requirement already satisfied: pillow\u003c14,\u003e=9.2.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (13.0.0)\n"}
+,{"stream_name":"stdout","time":8264.776276001,"data":"Collecting pydeck\u003c1,\u003e=0.8.0b4 (from streamlit)\n"}
+,{"stream_name":"stdout","time":8264.789073211,"data":"  Downloading pydeck-0.9.3-py2.py3-none-any.whl.metadata (4.2 kB)\n"}
+,{"stream_name":"stdout","time":8264.802975137,"data":"Collecting streamlit\n"}
+,{"stream_name":"stdout","time":8264.802998053,"data":"  Downloading streamlit-1.67.0-py3-none-any.whl.metadata (10 kB)\n"}
+,{"stream_name":"stdout","time":8264.803004022,"data":"Requirement already satisfied: altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (5.5.0)\n"}
+,{"stream_name":"stdout","time":8264.80300989,"data":"Requirement already satisfied: click\u003c9,\u003e=7.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (8.5.0)\n"}
+,{"stream_name":"stdout","time":8264.803014911,"data":"Requirement already satisfied: numpy\u003c3,\u003e=1.25.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.1.3)\n"}
+,{"stream_name":"stdout","time":8264.803020055,"data":"Requirement already satisfied: packaging\u003e=20 in /usr/local/lib/python3.13/dist-packages (from streamlit) (26.3)\n"}
+,{"stream_name":"stdout","time":8264.803034659,"data":"Requirement already satisfied: pandas\u003c4,\u003e=1.5.3 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.3.3)\n"}
+,{"stream_name":"stdout","time":8264.803039676,"data":"Requirement already satisfied: pillow\u003c14,\u003e=9.2.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (13.0.0)\n"}
+,{"stream_name":"stdout","time":8264.803043452,"data":"Collecting pydeck\u003c1,\u003e=0.8.0b4 (from streamlit)\n"}
+,{"stream_name":"stdout","time":8264.803047344,"data":"  Downloading pydeck-0.9.3-py2.py3-none-any.whl.metadata (4.2 kB)\n"}
+,{"stream_name":"stdout","time":8264.811283596,"data":"Requirement already satisfied: protobuf\u003c8,\u003e=5.26.1 in /usr/local/lib/python3.13/dist-packages (from streamlit) (7.36.2)\n"}
+,{"stream_name":"stdout","time":8264.812237376,"data":"Requirement already satisfied: pyarrow!=25.0.0,\u003c27,\u003e=12.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (23.0.1)\n"}
+,{"stream_name":"stdout","time":8264.813096434,"data":"Requirement already satisfied: requests\u003c3,\u003e=2.27 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.34.2)\n"}
+,{"stream_name":"stdout","time":8264.813955203,"data":"Requirement already satisfied: typing-extensions\u003c5,\u003e=4.10.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (4.16.0)\n"}
+,{"stream_name":"stdout","time":8264.814715005,"data":"Requirement already satisfied: starlette\u003c2,\u003e=0.46.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (1.9.0)\n"}
+,{"stream_name":"stdout","time":8264.815472663,"data":"Requirement already satisfied: uvicorn\u003c1,\u003e=0.30.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (0.54.0)\n"}
+,{"stream_name":"stdout","time":8264.816311446,"data":"Requirement already satisfied: anyio\u003c5,\u003e=4.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (4.15.1)\n"}
+,{"stream_name":"stdout","time":8264.81717135,"data":"Requirement already satisfied: python-multipart\u003c1,\u003e=0.0.10 in /usr/local/lib/python3.13/dist-packages (from streamlit) (0.0.32)\n"}
+,{"stream_name":"stdout","time":8264.818090341,"data":"Requirement already satisfied: websockets\u003c18,\u003e=12.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (15.0.1)\n"}
+,{"stream_name":"stdout","time":8264.818853157,"data":"Requirement already satisfied: itsdangerous\u003c3,\u003e=2.1.2 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.2.0)\n"}
+,{"stream_name":"stdout","time":8264.819892706,"data":"Requirement already satisfied: watchdog\u003c8,\u003e=2.1.5 in /usr/local/lib/python3.13/dist-packages (from streamlit) (6.0.0)\n"}
+,{"stream_name":"stdout","time":8264.824495737,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (3.1.6)\n"}
+,{"stream_name":"stdout","time":8264.82540138,"data":"Requirement already satisfied: jsonschema\u003e=3.0 in /usr/local/lib/python3.13/dist-packages (from altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (4.26.0)\n"}
+,{"stream_name":"stdout","time":8264.826295616,"data":"Requirement already satisfied: narwhals\u003e=1.14.2 in /usr/local/lib/python3.13/dist-packages (from altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (2.27.1)\n"}
+,{"stream_name":"stdout","time":8264.831715488,"data":"Requirement already satisfied: idna\u003e=2.8 in /usr/local/lib/python3.13/dist-packages (from anyio\u003c5,\u003e=4.0.0-\u003estreamlit) (3.20)\n"}
+,{"stream_name":"stdout","time":8264.85301664,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4,\u003e=1.5.3-\u003estreamlit) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":8264.853930689,"data":"Requirement already satisfied: pytz\u003e=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4,\u003e=1.5.3-\u003estreamlit) (2025.2)\n"}
+,{"stream_name":"stdout","time":8264.854796367,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4,\u003e=1.5.3-\u003estreamlit) (2026.5)\n"}
+,{"stream_name":"stdout","time":8264.877721518,"data":"Requirement already satisfied: charset_normalizer\u003c4,\u003e=2 in /usr/local/lib/python3.13/dist-packages (from requests\u003c3,\u003e=2.27-\u003estreamlit) (3.4.9)\n"}
+,{"stream_name":"stdout","time":8264.878783487,"data":"Requirement already satisfied: urllib3\u003c3,\u003e=1.26 in /usr/local/lib/python3.13/dist-packages (from requests\u003c3,\u003e=2.27-\u003estreamlit) (2.8.0)\n"}
+,{"stream_name":"stdout","time":8264.879624917,"data":"Requirement already satisfied: certifi\u003e=2023.5.7 in /usr/local/lib/python3.13/dist-packages (from requests\u003c3,\u003e=2.27-\u003estreamlit) (2026.10.23)\n"}
+,{"stream_name":"stdout","time":8264.898814349,"data":"Requirement already satisfied: h11\u003e=0.8 in /usr/local/lib/python3.13/dist-packages (from uvicorn\u003c1,\u003e=0.30.0-\u003estreamlit) (0.16.0)\n"}
+,{"stream_name":"stdout","time":8264.914132622,"data":"Requirement already satisfied: MarkupSafe\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (3.0.4)\n"}
+,{"stream_name":"stdout","time":8264.918625077,"data":"Requirement already satisfied: attrs\u003e=22.2.0 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (26.1.0)\n"}
+,{"stream_name":"stdout","time":8264.919538455,"data":"Requirement already satisfied: jsonschema-specifications\u003e=2023.03.6 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (2025.9.1)\n"}
+,{"stream_name":"stdout","time":8264.920416955,"data":"Requirement already satisfied: referencing\u003e=0.28.4 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (0.37.0)\n"}
+,{"stream_name":"stdout","time":8264.921356016,"data":"Requirement already satisfied: rpds-py\u003e=0.25.0 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (2026.9.1)\n"}
+,{"stream_name":"stdout","time":8264.940234291,"data":"Requirement already satisfied: six\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil\u003e=2.8.2-\u003epandas\u003c4,\u003e=1.5.3-\u003estreamlit) (1.17.0)\n"}
+,{"stream_name":"stdout","time":8264.966114491,"data":"Downloading streamlit-1.67.0-py3-none-any.whl (11.2 MB)\n"}
+,{"stream_name":"stdout","time":8265.013856592,"data":"Requirement already satisfied: protobuf\u003c8,\u003e=5.26.1 in /usr/local/lib/python3.13/dist-packages (from streamlit) (7.36.2)\n"}
+,{"stream_name":"stdout","time":8265.013910442,"data":"Requirement already satisfied: pyarrow!=25.0.0,\u003c27,\u003e=12.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (23.0.1)\n"}
+,{"stream_name":"stdout","time":8265.013917899,"data":"Requirement already satisfied: requests\u003c3,\u003e=2.27 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.34.2)\n"}
+,{"stream_name":"stdout","time":8265.013922564,"data":"Requirement already satisfied: typing-extensions\u003c5,\u003e=4.10.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (4.16.0)\n"}
+,{"stream_name":"stdout","time":8265.013927612,"data":"Requirement already satisfied: starlette\u003c2,\u003e=0.46.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (1.9.0)\n"}
+,{"stream_name":"stdout","time":8265.013943846,"data":"Requirement already satisfied: uvicorn\u003c1,\u003e=0.30.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (0.54.0)\n"}
+,{"stream_name":"stdout","time":8265.013948639,"data":"Requirement already satisfied: anyio\u003c5,\u003e=4.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (4.15.1)\n"}
+,{"stream_name":"stdout","time":8265.013952948,"data":"Requirement already satisfied: python-multipart\u003c1,\u003e=0.0.10 in /usr/local/lib/python3.13/dist-packages (from streamlit) (0.0.32)\n"}
+,{"stream_name":"stdout","time":8265.013958081,"data":"Requirement already satisfied: websockets\u003c18,\u003e=12.0.0 in /usr/local/lib/python3.13/dist-packages (from streamlit) (15.0.1)\n"}
+,{"stream_name":"stdout","time":8265.013962624,"data":"Requirement already satisfied: itsdangerous\u003c3,\u003e=2.1.2 in /usr/local/lib/python3.13/dist-packages (from streamlit) (2.2.0)\n"}
+,{"stream_name":"stdout","time":8265.013966821,"data":"Requirement already satisfied: watchdog\u003c8,\u003e=2.1.5 in /usr/local/lib/python3.13/dist-packages (from streamlit) (6.0.0)\n"}
+,{"stream_name":"stdout","time":8265.013970983,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (3.1.6)\n"}
+,{"stream_name":"stdout","time":8265.013975395,"data":"Requirement already satisfied: jsonschema\u003e=3.0 in /usr/local/lib/python3.13/dist-packages (from altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (4.26.0)\n"}
+,{"stream_name":"stdout","time":8265.013979697,"data":"Requirement already satisfied: narwhals\u003e=1.14.2 in /usr/local/lib/python3.13/dist-packages (from altair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (2.27.1)\n"}
+,{"stream_name":"stdout","time":8265.013986212,"data":"Requirement already satisfied: idna\u003e=2.8 in /usr/local/lib/python3.13/dist-packages (from anyio\u003c5,\u003e=4.0.0-\u003estreamlit) (3.20)\n"}
+,{"stream_name":"stdout","time":8265.013995462,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4,\u003e=1.5.3-\u003estreamlit) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":8265.013998488,"data":"Requirement already satisfied: pytz\u003e=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4,\u003e=1.5.3-\u003estreamlit) (2025.2)\n"}
+,{"stream_name":"stdout","time":8265.014001242,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas\u003c4,\u003e=1.5.3-\u003estreamlit) (2026.5)\n"}
+,{"stream_name":"stdout","time":8265.014003999,"data":"Requirement already satisfied: charset_normalizer\u003c4,\u003e=2 in /usr/local/lib/python3.13/dist-packages (from requests\u003c3,\u003e=2.27-\u003estreamlit) (3.4.9)\n"}
+,{"stream_name":"stdout","time":8265.014007365,"data":"Requirement already satisfied: urllib3\u003c3,\u003e=1.26 in /usr/local/lib/python3.13/dist-packages (from requests\u003c3,\u003e=2.27-\u003estreamlit) (2.8.0)\n"}
+,{"stream_name":"stdout","time":8265.014024929,"data":"Requirement already satisfied: certifi\u003e=2023.5.7 in /usr/local/lib/python3.13/dist-packages (from requests\u003c3,\u003e=2.27-\u003estreamlit) (2026.10.23)\n"}
+,{"stream_name":"stdout","time":8265.014029809,"data":"Requirement already satisfied: h11\u003e=0.8 in /usr/local/lib/python3.13/dist-packages (from uvicorn\u003c1,\u003e=0.30.0-\u003estreamlit) (0.16.0)\n"}
+,{"stream_name":"stdout","time":8265.014035161,"data":"Requirement already satisfied: MarkupSafe\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (3.0.4)\n"}
+,{"stream_name":"stdout","time":8265.014039764,"data":"Requirement already satisfied: attrs\u003e=22.2.0 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (26.1.0)\n"}
+,{"stream_name":"stdout","time":8265.014051843,"data":"Requirement already satisfied: jsonschema-specifications\u003e=2023.03.6 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (2025.9.1)\n"}
+,{"stream_name":"stdout","time":8265.014057039,"data":"Requirement already satisfied: referencing\u003e=0.28.4 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (0.37.0)\n"}
+,{"stream_name":"stdout","time":8265.014062004,"data":"Requirement already satisfied: rpds-py\u003e=0.25.0 in /usr/local/lib/python3.13/dist-packages (from jsonschema\u003e=3.0-\u003ealtair!=5.4.0,!=5.4.1,\u003c7,\u003e=5.0.0-\u003estreamlit) (2026.9.1)\n"}
+,{"stream_name":"stdout","time":8265.014066355,"data":"Requirement already satisfied: six\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil\u003e=2.8.2-\u003epandas\u003c4,\u003e=1.5.3-\u003estreamlit) (1.17.0)\n"}
+,{"stream_name":"stdout","time":8265.014070445,"data":"Downloading streamlit-1.67.0-py3-none-any.whl (11.2 MB)\n"}
+,{"stream_name":"stdout","time":8265.488515383,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.2/11.2 MB 23.3 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":8265.501496387,"data":"Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)\n"}
+,{"stream_name":"stdout","time":8265.690724024,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.2/11.2 MB 23.3 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":8265.690763126,"data":"Downloading pydeck-0.9.3-py2.py3-none-any.whl (11.4 MB)\n"}
+,{"stream_name":"stdout","time":8265.695361723,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 58.9 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":8265.89738208,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.4/11.4 MB 58.9 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":8267.875519066,"data":"Installing collected packages: pydeck, streamlit\n"}
+,{"stream_name":"stdout","time":8268.078542538,"data":"Installing collected packages: pydeck, streamlit\n"}
+,{"stream_name":"stdout","time":8269.438601538,"data":"\n"}
+,{"stream_name":"stdout","time":8269.523021274,"data":"Successfully installed pydeck-0.9.3 streamlit-1.67.0\n"}
+,{"stream_name":"stdout","time":8269.641552546,"data":"\n"}
+,{"stream_name":"stdout","time":8269.641622351,"data":"Successfully installed pydeck-0.9.3 streamlit-1.67.0\n"}
+,{"stream_name":"stdout","time":8269.827118542,"data":"Installation completed!\n"}
+,{"stream_name":"stdout","time":8269.82716596,"data":"\n"}
+,{"stream_name":"stdout","time":8269.827171841,"data":"Python version: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]\n"}
+,{"stream_name":"stdout","time":8269.827177214,"data":"Environment verification completed!\n"}
+,{"stream_name":"stdout","time":8270.029245523,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8270.029312492,"data":"ASL PREDICTION ENGINE INITIALIZATION\n"}
+,{"stream_name":"stdout","time":8270.029318887,"data":"============================================================\n"}
+,{"stream_name":"stdout","time":8270.029324055,"data":"Device: cuda\n"}
+,{"stream_name":"stdout","time":8270.02935031,"data":"Classes: 29\n"}
+,{"stream_name":"stdout","time":8270.02935458,"data":"Input size: 224\n"}
+,{"stream_name":"stderr","time":8273.341281213,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":8273.342432062,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":8273.342464708,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":8273.342470788,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":8273.342475391,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":8273.342481085,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":8273.342485498,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":8273.342489582,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":8273.342494495,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":8273.342498664,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":8273.342502996,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":8273.342507713,"data":"Exception encountered at \"In [17]\":\n"}
+,{"stream_name":"stderr","time":8273.342511659,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":8273.342515508,"data":"RuntimeError                              Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":8273.342519076,"data":"/tmp/ipykernel_23/677538421.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":8273.34252347,"data":"     69 )\n"}
+,{"stream_name":"stderr","time":8273.342527501,"data":"     70 \n"}
+,{"stream_name":"stderr","time":8273.34253122,"data":"---\u003e 71 asl_model.load_state_dict(state_dict)\n"}
+,{"stream_name":"stderr","time":8273.342535806,"data":"     72 \n"}
+,{"stream_name":"stderr","time":8273.342540147,"data":"     73 asl_model.to(device)\n"}
+,{"stream_name":"stderr","time":8273.342544862,"data":"\n"}
+,{"stream_name":"stderr","time":8273.342549135,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py in load_state_dict(self, state_dict, strict, assign)\n"}
+,{"stream_name":"stderr","time":8273.342553346,"data":"   2637 \n"}
+,{"stream_name":"stderr","time":8273.342557385,"data":"   2638         if len(error_msgs) \u003e 0:\n"}
+,{"stream_name":"stderr","time":8273.342561362,"data":"-\u003e 2639             raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":8273.342565763,"data":"   2640                 \"Error(s) in loading state_dict for {}:\\n\\t{}\".format(\n"}
+,{"stream_name":"stderr","time":8273.34257029,"data":"   2641                     self.__class__.__name__, \"\\n\\t\".join(error_msgs)\n"}
+,{"stream_name":"stderr","time":8273.342574397,"data":"\n"}
+,{"stream_name":"stderr","time":8273.342578118,"data":"RuntimeError: Error(s) in loading state_dict for ResNet:\n"}
+,{"stream_name":"stderr","time":8273.342582002,"data":"\tMissing key(s) in state_dict: \"fc.weight\", \"fc.bias\". \n"}
+,{"stream_name":"stderr","time":8273.342597834,"data":"\tUnexpected key(s) in state_dict: \"fc.1.weight\", \"fc.1.bias\". \n"}
+,{"stream_name":"stderr","time":8273.342602597,"data":"\n"}
+,{"stream_name":"stderr","time":8276.320812756,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8276.320852797,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8276.50702535,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8276.507087674,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8277.441059858,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8277.602058104,"data":"[NbConvertApp] Writing 1388081 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8280.907873787,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8281.938431177,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":8281.938478275,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8281.939208502,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8281.939432587,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8281.939905601,"data":"[NbConvertApp] Writing 714050 bytes to __results__.html\n"}
+]
